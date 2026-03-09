@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Miles Of Travel Memories</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo" onclick="showPage('home')">
+    <img src="logo.jpeg" alt="Miles of Travel Memories" style="height: 45px; object-fit: contain;">
+</div>
+  <ul class="nav-links">
+    <li><a onclick="showPage('home')" class="active" data-page="home">Home</a></li>
+    <li><a onclick="showPage('about')" data-page="about">About Us</a></li>
+    <li><a onclick="showPage('beaches')" data-page="beaches">Beaches</a></li>
+    <li><a onclick="showPage('historical')" data-page="historical">Historical</a></li>
+    <li><a onclick="showPage('hills')" data-page="hills">Hill Stations</a></li>
+    <li><a onclick="showPage('adventures')" data-page="adventures">Adventures</a></li>
+    <li><a onclick="showPage('tips')" data-page="tips">Travel Tips</a></li>
+  </ul>
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a onclick="showPage('home');closeMenu()" data-page="home">Home</a>
+  <a onclick="showPage('about');closeMenu()" data-page="about">About Us</a>
+  <a onclick="showPage('beaches');closeMenu()" data-page="beaches">Beaches</a>
+  <a onclick="showPage('historical');closeMenu()" data-page="historical">Historical Places</a>
+  <a onclick="showPage('hills');closeMenu()" data-page="hills">Hill Stations</a>
+  <a onclick="showPage('adventures');closeMenu()" data-page="adventures">Adventures</a>
+  <a onclick="showPage('tips');closeMenu()" data-page="tips">Travel Tips</a>
+</div>
+
+<!-- ═══════════════ HOME PAGE ═══════════════ -->
+<div id="page-home" class="page active">
+  <div class="hero">
+    <div class="hero-content">
+      <div class="hero-badge">✦ Explore Andhra Pradesh ✦</div>
+      <h1>Miles of <em>Travel</em><br>Memories</h1>
+      <p>Where Every Mile in Andhra Tells a Story</p>
+      <div class="hero-btns">
+        <button class="btn-primary" onclick="showPage('beaches')">Explore Now</button>
+        <button class="btn-outline" onclick="showPage('about')">About Us</button>
+      </div>
+    </div>
+    <div class="hero-waves"></div>
+  </div>
+
+  <div class="features">
+    <div class="section-header">
+      <span class="section-label">✦ Discover</span>
+      <h2 class="section-title">Explore <em>Andhra Pradesh</em></h2>
+    </div>
+    <div class="cards-grid">
+      <div class="feature-card reveal" onclick="showPage('beaches')">
+        <img src="Beaches(home).jpeg" alt="Beaches">
+        <div class="feature-card-body">
+          <span class="card-tag">🌊 Beaches</span>
+          <h3>Beaches</h3>
+          <p>Golden sands and azure waters stretching along the Bay of Bengal. Peaceful coastal retreats await.</p>
+          <span class="card-arrow">Explore →</span>
+        </div>
+      </div>
+      <div class="feature-card reveal" onclick="showPage('historical')">
+        <img src="historical(home).jpg" alt="Historical">
+        <div class="feature-card-body">
+          <span class="card-tag">🏛️ Historical</span>
+          <h3>Historical Places</h3>
+          <p>Ancient temples, forts, and ruins that echo the grandeur of empires that shaped South India.</p>
+          <span class="card-arrow">Explore →</span>
+        </div>
+      </div>
+      <div class="feature-card reveal" onclick="showPage('hills')">
+        <img src="hills(home).jpg" alt="Hills">
+        <div class="feature-card-body">
+          <span class="card-tag">⛰️ Hill Stations</span>
+          <h3>Hill Stations</h3>
+          <p>Misty peaks and lush valleys of the Eastern Ghats — the perfect escape from summer heat.</p>
+          <span class="card-arrow">Explore →</span>
+        </div>
+      </div>
+      <div class="feature-card reveal" onclick="showPage('adventures')">
+        <img src="Adventure(home).jpeg" alt="Adventure">
+        <div class="feature-card-body">
+          <span class="card-tag">🏕️ Adventures</span>
+          <h3>Adventures</h3>
+          <p>Trekking, river rafting, camping and more — for those who seek thrill in the wild outdoors.</p>
+          <span class="card-arrow">Explore →</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="highlight-strip">
+    <h2>Why Andhra Pradesh?</h2>
+    <p>A state rich in culture, nature, heritage and coastal beauty</p>
+    <div class="stats-row">
+      <div class="stat"><div class="stat-num">974km</div><div class="stat-label">Coastline</div></div>
+      <div class="stat"><div class="stat-num">15+</div><div class="stat-label">Places Covered</div></div>
+      <div class="stat"><div class="stat-num">4</div><div class="stat-label">Categories</div></div>
+      <div class="stat"><div class="stat-num">∞</div><div class="stat-label">Memories</div></div>
+    </div>
+  </div>
+
+  <footer>
+    <strong>Miles of Travel Memories</strong>
+    <p>Where Every Mile in Andhra Tells a Story · Made with ♥ for Andhra Pradesh</p>
+  </footer>
+</div>
+
+<!-- ═══════════════ ABOUT PAGE ═══════════════ -->
+<div id="page-about" class="page">
+  <div class="page-hero">
+    <h1>About <em>Us</em></h1>
+    <p>Passionate about Andhra Pradesh and web development</p>
+  </div>
+  <div class="about-section">
+    <div class="about-grid">
+      <div class="about-img">
+        <img src="about us(background).jfif" alt="Travel">
+      </div>
+      <div class="about-content">
+        <h2>Our Story</h2>
+        <div class="about-block">
+          <h3>🌍 Who We Are</h3>
+          <p>We are a travel information website that helps people explore beautiful places in Andhra Pradesh.</p>
+        </div>
+        <div class="about-block">
+          <h3>💡 What We Do</h3>
+          <p>We provide clear details and photos of beaches, hill stations, waterfalls and adventure spots.</p>
+        </div>
+        <div class="about-block">
+          <h3>🎯 Our Mission</h3>
+          <p>To make travel easy for everyone with simple and useful information.</p>
+        </div>
+        <div class="about-block">
+          <h3>🗺️ What You Will Find Here</h3>
+          <p>Category-wise travel places with short descriptions and images.</p>
+        </div>
+        <div class="about-block">
+          <h3>❤️ Why We Created This Website</h3>
+          <p>This website is created with interest in web development and a passion for exploring Andhra Pradesh.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <footer>
+    <strong>Miles of Travel Memories</strong>
+    <p>Where Every Mile in Andhra Tells a Story · Made with ♥ for Andhra Pradesh</p>
+  </footer>
+</div>
+
+<!-- ═══════════════ BEACHES PAGE ═══════════════ -->
+<div id="page-beaches" class="page">
+  <div class="page-hero">
+    <h1><em>Beaches</em></h1>
+    <p>Golden shores along the Bay of Bengal</p>
+  </div>
+  <div class="places-section">
+    <div class="places-grid">
+
+      <div class="place-card reveal">
+        <div class="place-img-wrap">
+          <img src="Rushikonda.jpeg" alt="Rushikonda Beach">
+          <div class="place-img-overlay"><div class="place-name">Rushikonda Beach</div></div>
+        </div>
+        <div class="place-body">
+          <p>Known as the "Jewel of Vizag," Rushikonda is a pristine beach with crystal-clear blue waters, perfect for water sports and relaxation. Flanked by lush green hills, it's one of Andhra Pradesh's most scenic beaches.</p>
+          <div class="info-box">
+            <div class="info-box-title">🗓️ Best Time to Visit</div>
+            <p>October to March — cool and pleasant weather, ideal for water sports.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="place-card reveal">
+        <div class="place-img-wrap">
+          <img src="Ramakrishna.jpeg" alt="RK Beach">
+          <div class="place-img-overlay"><div class="place-name">Ramakrishna Beach</div></div>
+        </div>
+        <div class="place-body">
+          <p>Located in the heart of Visakhapatnam city, Ramakrishna Beach (RK Beach) is a bustling beach promenade with a submarine museum, statues, and lively street food stalls. Perfect for an evening stroll.</p>
+          <div class="info-box">
+            <div class="info-box-title">🗓️ Best Time to Visit</div>
+            <p>November to February — pleasant evenings. Avoid peak summer for crowded conditions.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="place-card reveal">
+        <div class="place-img-wrap">
+          <img src="manginipatnam.jpeg" alt="Manginapatnam Beach">
+          <div class="place-img-overlay"><div class="place-name">Manginapatnam Beach</div></div>
+        </div>
+        <div class="place-body">
+          <p>A serene and less-crowded beach near Machilipatnam, Manginapatnam is known for its calm waters and traditional fishing communities. It offers an authentic coastal Andhra experience away from tourist crowds.</p>
+          <div class="info-box">
+            <div class="info-box-title">🗓️ Best Time to Visit</div>
+            <p>October to February — calm seas and comfortable temperatures.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="place-card reveal">
+        <div class="place-img-wrap">
+          <img src="kakinada.jpeg" alt="Kakinada Beach">
+          <div class="place-img-overlay"><div class="place-name">Kakinada Beach</div></div>
+        </div>
+        <div class="place-body">
+          <p>Kakinada Beach is a beautiful coastal stretch near Hope Island, a unique geographical formation. The beach is known for its clean sands, shrimp culture lagoons, and stunning views of the Bay of Bengal.</p>
+          <div class="info-box">
+            <div class="info-box-title">🗓️ Best Time to Visit</div>
+            <p>November to March — ideal weather. The Hope Island boat trip is best done in winter months.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <footer>
+    <strong>Miles of Travel Memories</strong>
+    <p>Where Every Mile in Andhra Tells a Story · Made with ♥ for Andhra Pradesh</p>
+  </footer>
+</div>
+
+<!-- ═══════════════ HISTORICAL PAGE ═══════════════ -->
+<div id="page-historical" class="page">
+  <div class="page-hero">
+    <h1><em>Historical Places</em></h1>
+    <p>Ancient heritage of Andhra's glorious past</p>
+  </div>
+  <div class="places-section">
+    <div class="places-grid">
+
+      <div class="place-card reveal">
+        <div class="place-img-wrap">
+          <img src="srisailam.jpeg" alt="Srisailam Temple">
+          <div class="place-img-overlay"><div class="place-name">Srisailam Temple</div></div>
+        </div>
+        <div class="place-body">
+          <p>Located in the scenic Nallamala Hills, this temple is dedicated to Mallikarjuna (Lord Shiva) and Bhramaramba. It is one of the twelve sacred Jyotirlinga temples in India.</p>
+          <div class="info-box">
+            <div class="info-box-title">🗓️ Best Time to Visit</div>
+            <p>October to March — Comfortable climate for travel</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="place-card reveal">
+        <div class="place-img-wrap">
+          <img src="tirumala.jpg" alt="Tirupati">
+          <div class="place-img-overlay"><div class="place-name">Tirumala Venkateswara</div></div>
+        </div>
+        <div class="place-body">
+          <p>This famous temple is located in Tirupati and is dedicated to Lord Venkateswara, a form of Vishnu. It is one of the most visited pilgrimage sites in the world and is situated on the beautiful Tirumala hills.</p>
+          <div class="info-box">
+            <div class="info-box-title">🗓️ Best Time to Visit</div>
+            <p>September to February — cool and pleasant weather</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="place-card reveal">
+        <div class="place-img-wrap">
+          <img src="kondapalli fort.jpeg" alt="Kondapalli Fort">
+          <div class="place-img-overlay"><div class="place-name">Kondapalli Fort</div></div>
+        </div>
+        <div class="place-body">
+          <p>Perched atop a hill near Vijayawada, Kondapalli Fort is a 14th-century fortification with stunning views of the Krishna River valley. It's surrounded by the famous Kondapalli forest and is known for its wooden toy-making village below.</p>
+          <div class="info-box">
+            <div class="info-box-title">🗓️ Best Time to Visit</div>
+            <p>October to February — trekking to the fort is most enjoyable in cool weather.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="place-card reveal">
+        <div class="place-img-wrap">
+          <img src="gandikota fort.jpeg" alt="gandikota fort">
+          <div class="place-img-overlay"><div class="place-name">Gandikota Fort</div></div>
+        </div>
+        <div class="place-body">
+          <p>This historic fort is located near the Pennar River and is often called the Grand Canyon of India. It features ancient fort walls, temples, and stunning canyon views.</p>
+          <div class="info-box">
+            <div class="info-box-title">🗓️ Best Time to Visit</div>
+            <p>October to March — the boat ride and island walks are pleasant in winter months.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <footer>
+    <strong>Miles of Travel Memories</strong>
+    <p>Where Every Mile in Andhra Tells a Story · Made with ♥ for Andhra Pradesh</p>
+  </footer>
+</div>
+
+<!-- ═══════════════ HILL STATIONS PAGE ═══════════════ -->
+<div id="page-hills" class="page">
+  <div class="page-hero">
+    <h1><em>Hill Stations</em></h1>
+    <p>Misty peaks and cool valleys of the Eastern Ghats</p>
+  </div>
+  <div class="places-section">
+    <div class="places-grid">
+
+      <div class="place-card reveal">
+        <div class="place-img-wrap">
+          <img src="Araku.jpeg" alt="Araku Valley">
+          <div class="place-img-overlay"><div class="place-name">Araku Valley</div></div>
+        </div>
+        <div class="place-body">
+          <p>Araku Valley is a breathtaking hill station nestled in the Eastern Ghats at 1,100m elevation. Known for its coffee plantations, tribal culture, and the spectacular Borra Caves, Araku is Andhra's most beloved hill retreat.</p>
+          <div class="info-box">
+            <div class="info-box-title">🗓️ Best Time to Visit</div>
+            <p>October to February — the weather is cool and pleasant. Monsoon (July-Sept) brings lush greenery.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="place-card reveal">
+        <div class="place-img-wrap">
+          <img src="horsley hills.jpeg" alt="Horsley Hills">
+          <div class="place-img-overlay"><div class="place-name">Horsley Hills</div></div>
+        </div>
+        <div class="place-body">
+          <p>Dubbed the "Ooty of Andhra Pradesh," Horsley Hills rises to 1,265m and offers dense forests, cool temperatures, and beautiful viewpoints. The hills are famous for the ancient Gunjana Tree believed to be over 150 years old.</p>
+          <div class="info-box">
+            <div class="info-box-title">🗓️ Best Time to Visit</div>
+            <p>September to February — pleasant and cool. Avoid peak summer as it can get crowded.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="place-card reveal">
+        <div class="place-img-wrap">
+          <img src="lambasingi.jpeg" alt="Lambasingi">
+          <div class="place-img-overlay"><div class="place-name">Lambasingi</div></div>
+        </div>
+        <div class="place-body">
+          <p>Often called the "Kashmir of Andhra Pradesh," Lambasingi is a quaint village in the Visakhapatnam district famous for experiencing near-zero temperatures in winter. It's surrounded by apple orchards and verdant forests.</p>
+          <div class="info-box">
+            <div class="info-box-title">🗓️ Best Time to Visit</div>
+            <p>November to January — temperatures dip to 0–5°C, offering a rare snow-like frost experience in AP.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="place-card reveal">
+        <div class="place-img-wrap">
+          <img src="papikondalu.jpeg" alt="Papi Hills">
+          <div class="place-img-overlay"><div class="place-name">Papikondalu</div></div>
+        </div>
+        <div class="place-body">
+          <p>Papikondalu is a gorgeous gorge on the Godavari River flanked by steep, forested hills. The boat cruise through this gorge is one of the most scenic river journeys in India, winding past tribal villages and waterfalls.</p>
+          <div class="info-box">
+            <div class="info-box-title">🗓️ Best Time to Visit</div>
+            <p>October to March — the river is calm and the journey is safe. Avoid monsoon season for boat trips.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <footer>
+    <strong>Miles of Travel Memories</strong>
+    <p>Where Every Mile in Andhra Tells a Story · Made with ♥ for Andhra Pradesh</p>
+  </footer>
+</div>
+
+<!-- ═══════════════ ADVENTURES PAGE ═══════════════ -->
+<div id="page-adventures" class="page">
+  <div class="page-hero">
+    <h1><em>Adventures</em></h1>
+    <p>Thrills, trails and wild explorations</p>
+  </div>
+  <div class="places-section">
+    <div class="places-grid">
+
+      <div class="place-card reveal">
+        <div class="place-img-wrap">
+          <img src="Borra acves.jpeg" alt="Trekking">
+          <div class="place-img-overlay"><div class="place-name">Borra Caves Trek</div></div>
+        </div>
+        <div class="place-body">
+          <p>Located near Araku Valley, Borra Caves are one of India's largest natural caves, at a depth of 80 meters. The surrounding tribal hills offer excellent trekking routes through dense sal forests and rocky terrain.</p>
+          <div class="info-box">
+            <div class="info-box-title">🗓️ Best Time to Visit</div>
+            <p>October to March — safe trekking conditions. Post-monsoon (Oct-Nov) brings the most scenic views.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="place-card reveal">
+        <div class="place-img-wrap">
+          <img src="Bhavani island.jpeg" alt="Water Sports">
+          <div class="place-img-overlay"><div class="place-name">Bhavani Island Water Sports</div></div>
+        </div>
+        <div class="place-body">
+          <p>Situated on the Krishna River near Vijayawada, Bhavani Island is India's largest inhabited river island. It offers thrilling water sports including jet skiing, kayaking, and speed boats, set against lush green surroundings.</p>
+          <div class="info-box">
+            <div class="info-box-title">🗓️ Best Time to Visit</div>
+            <p>October to March — river water levels ideal for water sports. Avoid monsoon months.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="place-card reveal">
+        <div class="place-img-wrap">
+          <img src="Talakona waterfall.jpeg" alt="Camping">
+          <div class="place-img-overlay"><div class="place-name">Talakona Waterfall Camping</div></div>
+        </div>
+        <div class="place-body">
+          <p>Talakona is the highest waterfall in Andhra Pradesh (270 feet), nestled in the Sri Venkateswara National Park. It's a prime spot for jungle trekking, bird watching, camping in the forest, and refreshing waterfall dips.</p>
+          <div class="info-box">
+            <div class="info-box-title">🗓️ Best Time to Visit</div>
+            <p>July to February — waterfall is at its fullest post-monsoon. October onwards is best for trekking.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="place-card reveal">
+        <div class="place-img-wrap">
+          <img src="Adventure(home).jpeg" alt="Nagari hill trekking">
+          <div class="place-img-overlay"><div class="place-name">Nagari Hill trek</div></div>
+        </div>
+        <div class="place-body">
+          <p>Nagari Hills is a scenic hill range near Tirupati known for trekking and beautiful viewpoints. The hills are famous for the rock formation called Nagari Nose, which looks like a human nose.</p>
+          <div class="info-box">
+            <div class="info-box-title">🗓️ Best Time to Visit</div>
+            <p>October to February — Pleasant trekking weather.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <footer>
+    <strong>Miles of Travel Memories</strong>
+    <p>Where Every Mile in Andhra Tells a Story · Made with ♥ for Andhra Pradesh</p>
+  </footer>
+</div>
+
+<!-- ═══════════════ TRAVEL TIPS PAGE ═══════════════ -->
+<div id="page-tips" class="page">
+  <div class="page-hero">
+    <h1><em>Travel Tips</em></h1>
+    <p>Smart advice for a smooth Andhra adventure</p>
+  </div>
+  <div class="tips-section">
+    <div class="section-header" style="margin-bottom:2.5rem;">
+      <span class="section-label">✦ Essential</span>
+      <h2 class="section-title">Before You <em>Go</em></h2>
+    </div>
+
+    <div class="tip-item reveal">
+      <div class="tip-icon">🌡️</div>
+      <div class="tip-content">
+        <h3>Best Season to Visit Andhra Pradesh</h3>
+        <p>October to February is the ideal time. The weather is cool and dry, making sightseeing, trekking, and beach visits very comfortable. Avoid peak summer (April–June) when temperatures can soar above 40°C.</p>
+      </div>
+    </div>
+
+    <div class="tip-item reveal">
+      <div class="tip-icon">🚆</div>
+      <div class="tip-content">
+        <h3>How to Get Around</h3>
+        <p>Andhra Pradesh is well connected by Indian Railways. For hill stations and remote areas, hire a local taxi or rent a car. APSRTC buses are economical for intercity travel. The Vizag-Araku train is a must-experience scenic route.</p>
+      </div>
+    </div>
+
+    <div class="tip-item reveal">
+      <div class="tip-icon">🏨</div>
+      <div class="tip-content">
+        <h3>Accommodation Options</h3>
+        <p>APTDC (Andhra Pradesh Tourism Development Corporation) runs guest houses at most tourist spots, which are affordable and well located. Book in advance for peak season (October–January). Homestays in tribal areas like Araku offer unique cultural experiences.</p>
+      </div>
+    </div>
+
+    <div class="tip-item reveal">
+      <div class="tip-icon">🍛</div>
+      <div class="tip-content">
+        <h3>Food & Cuisine</h3>
+        <p>Andhra cuisine is famous for its spicy food. Must-try dishes include Gongura Mutton, Pesarattu, Pootharekulu sweets, and fresh seafood on the coast. Always drink bottled or purified water. Street food is great — pick busy, clean stalls.</p>
+      </div>
+    </div>
+
+    <div class="tip-item reveal">
+      <div class="tip-icon">🎒</div>
+      <div class="tip-content">
+        <h3>What to Pack</h3>
+        <p>Carry light cotton clothes for coastal areas, and warm layers for hill stations. Sturdy footwear is a must for trekking sites. Always carry a reusable water bottle, sunscreen, insect repellent, a basic first-aid kit, and offline maps for remote destinations.</p>
+      </div>
+    </div>
+
+    <div class="tip-item reveal">
+      <div class="tip-icon">📱</div>
+      <div class="tip-content">
+        <h3>Connectivity & Safety</h3>
+        <p>Mobile network coverage is strong in cities and major tourist spots. Remote areas like Lambasingi and Gandikota have poor connectivity — download offline maps (Google Maps, Maps.me) before heading out. Inform someone of your itinerary for trekking trips.</p>
+      </div>
+    </div>
+
+    <div class="tip-item reveal">
+      <div class="tip-icon">🕌</div>
+      <div class="tip-content">
+        <h3>Respecting Local Culture</h3>
+        <p>Remove footwear before entering temples. Ask permission before photographing tribal communities. Dress modestly at religious sites. Participate in local festivals like Ugadi and Sankranthi if your visit coincides — it's a wonderful cultural experience.</p>
+      </div>
+    </div>
+
+    <div class="tip-item reveal">
+      <div class="tip-icon">💰</div>
+      <div class="tip-content">
+        <h3>Budget Planning</h3>
+        <p>Andhra Pradesh is very budget-friendly. Local transportation, food, and APTDC accommodation are affordable. Keep cash handy for rural and hill areas as UPI/card may not work everywhere. Entry tickets to monuments are generally ₹10–₹50 per person.</p>
+      </div>
+    </div>
+
+  </div>
+  <footer>
+    <strong>Miles of Travel Memories</strong>
+    <p>Where Every Mile in Andhra Tells a Story · Made with ♥ for Andhra Pradesh</p>
+  </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
